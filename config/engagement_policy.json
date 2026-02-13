@@ -1,0 +1,5 @@
+{
+  "reply_queue_target": 3,
+  "no_repeat_days": 30,
+  "templates_file": "config/reply_templates.json"
+}

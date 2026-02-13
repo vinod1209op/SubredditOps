@@ -1,0 +1,57 @@
+{
+  "name": "post_queue_runner",
+  "nodes": [
+    {
+      "id": "cron",
+      "name": "Cron",
+      "type": "n8n-nodes-base.cron",
+      "typeVersion": 1,
+      "position": [200, 300],
+      "parameters": {
+        "triggerTimes": {
+          "item": [
+            {
+              "mode": "everyDay",
+              "hour": 9,
+              "minute": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "post",
+      "name": "Post One",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 2,
+      "position": [450, 300],
+      "parameters": {
+        "command": "node --loader ts-node/esm playwright/post_from_queue.ts --account account1"
+      }
+    },
+    {
+      "id": "sync",
+      "name": "Sync Queue",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 2,
+      "position": [700, 300],
+      "parameters": {
+        "command": "node --loader ts-node/esm scripts/sync_queue.ts --queue post_queue.json"
+      }
+    }
+  ],
+  "connections": {
+    "Cron": {
+      "main": [
+        [{ "node": "Post One", "type": "main", "index": 0 }]
+      ]
+    },
+    "Post One": {
+      "main": [
+        [{ "node": "Sync Queue", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {}
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "account1",
+    "timezone": "America/Los_Angeles",
+    "post_window_local": { "start": "09:00", "end": "21:00" },
+    "proxy": null
+  },
+  {
+    "name": "account2",
+    "timezone": "Europe/London",
+    "post_window_local": { "start": "09:00", "end": "21:00" },
+    "proxy": null
+  },
+  {
+    "name": "account3",
+    "timezone": "Europe/Berlin",
+    "post_window_local": { "start": "09:00", "end": "21:00" },
+    "proxy": null
+  }
+]

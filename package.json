@@ -1,0 +1,30 @@
+{
+  "name": "subredditops-automation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "npm install && npx playwright install --with-deps",
+    "lint": "node -e \"console.log('no lint configured yet')\"",
+    "validate:config": "tsx scripts/validate_config.ts",
+    "validate:selectors": "tsx scripts/validate_selectors.ts",
+    "queue:post": "tsx scripts/generate_post_queue.ts",
+    "queue:reply": "tsx scripts/generate_reply_queue.ts",
+    "post": "tsx playwright/post_from_queue.ts",
+    "reply": "tsx playwright/reply_from_queue.ts",
+    "moderation": "tsx playwright/setup_moderation.ts",
+    "create-sub": "tsx playwright/create_subreddit.ts",
+    "health": "tsx playwright/login_health_check.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.48.0",
+    "dotenv": "^16.4.5",
+    "playwright": "^1.49.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}

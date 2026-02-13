@@ -1,0 +1,9 @@
+{
+  "default": [
+    "Appreciate you sharing. What part felt most important to you?",
+    "This is a thoughtful point. Have you noticed any patterns over time?"
+  ],
+  "clarification": [
+    "When you say [term], do you mean [interpretation]?"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "apply_automod": true,
+  "apply_rules": true,
+  "apply_flairs": true,
+  "rules": [
+    {"title": "Be respectful", "description": "No harassment or hate."},
+    {"title": "No medical advice", "description": "Share experiences, not prescriptions."}
+  ]
+}

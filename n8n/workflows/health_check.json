@@ -1,0 +1,42 @@
+{
+  "name": "health_check",
+  "nodes": [
+    {
+      "id": "cron",
+      "name": "Cron",
+      "type": "n8n-nodes-base.cron",
+      "typeVersion": 1,
+      "position": [200, 300],
+      "parameters": {
+        "triggerTimes": {
+          "item": [
+            {
+              "mode": "everyDay",
+              "hour": 7,
+              "minute": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "health",
+      "name": "Login Health Check",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 2,
+      "position": [450, 300],
+      "parameters": {
+        "command": "node --loader ts-node/esm playwright/login_health_check.ts --account account1"
+      }
+    }
+  ],
+  "connections": {
+    "Cron": {
+      "main": [
+        [{ "node": "Login Health Check", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {}
+}

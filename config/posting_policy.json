@@ -1,0 +1,11 @@
+{
+  "queue_target": 6,
+  "max_posts_per_day": 3,
+  "allowed_subreddits": ["ExampleSub1", "ExampleSub2"],
+  "content_mix": {
+    "discussion": 40,
+    "resource": 30,
+    "experience": 20,
+    "news": 10
+  }
+}

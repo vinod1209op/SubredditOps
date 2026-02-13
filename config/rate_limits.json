@@ -1,0 +1,6 @@
+{
+  "post_per_run": 1,
+  "reply_per_run": 1,
+  "max_per_day": 3,
+  "max_attempts": 3
+}

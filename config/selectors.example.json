@@ -1,0 +1,35 @@
+{
+  "login": {
+    "username": "input[name='username']",
+    "password": "input[type='password']",
+    "submit": "button[type='submit']",
+    "logged_in_indicator": "a[aria-label='User menu']"
+  },
+  "post": {
+    "create_post_button": "button:has-text('Create Post')",
+    "title_input": "textarea[placeholder='Title']",
+    "body_input": "div[role='textbox']",
+    "submit_button": "button:has-text('Post')",
+    "switch_to_markdown_button": "button:has-text('Markdown')"
+  },
+  "comment": {
+    "comment_box": "div[role='textbox']",
+    "submit_button": "button:has-text('Comment')"
+  },
+  "moderation": {
+    "automod_textarea": "textarea[name='content']",
+    "automod_save_button": "button:has-text('save')"
+  },
+  "moderation_rules": {
+    "add_rule_button": "button:has-text('Add rule')",
+    "rule_title_input": "input[name='title']",
+    "rule_description_input": "textarea[name='description']",
+    "rule_save_button": "button:has-text('Save')"
+  },
+  "subreddit_create": {
+    "name_input": "input[name='name']",
+    "title_input": "input[name='title']",
+    "description_input": "textarea[name='description']",
+    "submit_button": "button[type='submit']"
+  }
+}

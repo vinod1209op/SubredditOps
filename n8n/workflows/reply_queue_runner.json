@@ -1,0 +1,57 @@
+{
+  "name": "reply_queue_runner",
+  "nodes": [
+    {
+      "id": "cron",
+      "name": "Cron",
+      "type": "n8n-nodes-base.cron",
+      "typeVersion": 1,
+      "position": [200, 300],
+      "parameters": {
+        "triggerTimes": {
+          "item": [
+            {
+              "mode": "everyDay",
+              "hour": 10,
+              "minute": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "reply",
+      "name": "Reply One",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 2,
+      "position": [450, 300],
+      "parameters": {
+        "command": "node --loader ts-node/esm playwright/reply_from_queue.ts --account account1"
+      }
+    },
+    {
+      "id": "sync",
+      "name": "Sync Queue",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 2,
+      "position": [700, 300],
+      "parameters": {
+        "command": "node --loader ts-node/esm scripts/sync_queue.ts --queue reply_queue.json"
+      }
+    }
+  ],
+  "connections": {
+    "Cron": {
+      "main": [
+        [{ "node": "Reply One", "type": "main", "index": 0 }]
+      ]
+    },
+    "Reply One": {
+      "main": [
+        [{ "node": "Sync Queue", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {}
+}

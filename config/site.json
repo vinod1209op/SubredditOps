@@ -1,0 +1,9 @@
+{
+  "base_url": "https://www.reddit.com",
+  "login_url": "https://www.reddit.com/login",
+  "subreddit_url": "https://www.reddit.com/r/{subreddit}",
+  "submit_url": "https://www.reddit.com/r/{subreddit}/submit",
+  "create_subreddit_url": "https://www.reddit.com/subreddits/create",
+  "moderation_rules_url": "https://www.reddit.com/r/{subreddit}/about/rules",
+  "automod_url": "https://www.reddit.com/r/{subreddit}/about/automoderator"
+}

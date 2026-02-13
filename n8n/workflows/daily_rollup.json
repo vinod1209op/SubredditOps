@@ -1,0 +1,42 @@
+{
+  "name": "daily_rollup",
+  "nodes": [
+    {
+      "id": "cron",
+      "name": "Cron",
+      "type": "n8n-nodes-base.cron",
+      "typeVersion": 1,
+      "position": [200, 300],
+      "parameters": {
+        "triggerTimes": {
+          "item": [
+            {
+              "mode": "everyDay",
+              "hour": 23,
+              "minute": 30
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rollup",
+      "name": "Validate Config",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 2,
+      "position": [450, 300],
+      "parameters": {
+        "command": "node --loader ts-node/esm scripts/validate_config.ts"
+      }
+    }
+  ],
+  "connections": {
+    "Cron": {
+      "main": [
+        [{ "node": "Validate Config", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {}
+}

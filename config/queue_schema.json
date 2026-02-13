@@ -1,0 +1,20 @@
+{
+  "post_queue": {
+    "id": "string",
+    "type": "string",
+    "subreddit": "string",
+    "title": "string",
+    "body": "string",
+    "status": "pending|posted|failed|skipped",
+    "attempts": "number",
+    "created_at": "ISO-8601"
+  },
+  "reply_queue": {
+    "id": "string",
+    "post_url": "string",
+    "reply": "string",
+    "status": "pending|posted|failed|skipped",
+    "attempts": "number",
+    "created_at": "ISO-8601"
+  }
+}

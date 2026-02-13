@@ -1,0 +1,35 @@
+{
+  "login": {
+    "username": "",
+    "password": "",
+    "submit": "",
+    "logged_in_indicator": ""
+  },
+  "post": {
+    "create_post_button": "",
+    "title_input": "",
+    "body_input": "",
+    "submit_button": "",
+    "switch_to_markdown_button": ""
+  },
+  "comment": {
+    "comment_box": "",
+    "submit_button": ""
+  },
+  "moderation": {
+    "automod_textarea": "",
+    "automod_save_button": ""
+  },
+  "moderation_rules": {
+    "add_rule_button": "",
+    "rule_title_input": "",
+    "rule_description_input": "",
+    "rule_save_button": ""
+  },
+  "subreddit_create": {
+    "name_input": "",
+    "title_input": "",
+    "description_input": "",
+    "submit_button": ""
+  }
+}

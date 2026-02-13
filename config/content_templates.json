@@ -1,0 +1,14 @@
+{
+  "discussion": [
+    "Discussion prompt: [topic] — what perspectives are missing?"
+  ],
+  "resource": [
+    "Resource roundup: [topic] — share your best sources."
+  ],
+  "experience": [
+    "Experience share: [topic] — what surprised you most?"
+  ],
+  "news": [
+    "News note: [headline] — what does this change?"
+  ]
+}

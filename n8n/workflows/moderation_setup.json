@@ -1,0 +1,32 @@
+{
+  "name": "moderation_setup",
+  "nodes": [
+    {
+      "id": "manual",
+      "name": "Manual Approval",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [200, 300],
+      "parameters": {}
+    },
+    {
+      "id": "moderation",
+      "name": "Apply Moderation",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 2,
+      "position": [450, 300],
+      "parameters": {
+        "command": "node --loader ts-node/esm playwright/setup_moderation.ts --account account1 --subreddit ExampleSub1"
+      }
+    }
+  ],
+  "connections": {
+    "Manual Approval": {
+      "main": [
+        [{ "node": "Apply Moderation", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {}
+}

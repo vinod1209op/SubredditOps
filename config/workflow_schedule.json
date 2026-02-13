@@ -1,0 +1,12 @@
+{
+  "posting": {
+    "account1": "0 17 * * *",
+    "account2": "0 10 * * *",
+    "account3": "0 9 * * *"
+  },
+  "engagement": {
+    "account1": "0 17 * * *",
+    "account2": "0 10 * * *",
+    "account3": "0 9 * * *"
+  }
+}
